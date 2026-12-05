@@ -23,9 +23,9 @@ Serial output: sout = Q[3]   (the bit about to be shifted out)
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30c3fab2-ca37-47b2-a2fc-5205b1f2fbc7" />
 
 Testbench Program
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b8a5b75b-5df0-4b01-a8b5-26edc0c841be" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 184340" src="https://github.com/user-attachments/assets/f358ed23-23a8-425a-ada2-914df23fc8df" />
 
-<img width="733" height="433" alt="Screenshot 2026-12-05 184314" src="https://github.com/user-attachments/assets/c4627b5a-11e3-476f-9276-d7c2a0d534fe" />
+<img width="733" height="433" alt="Screenshot 2026-12-05 184314" src="https://github.com/user-attachments/assets/c9085230-bc1a-441e-b357-39baade8e98e" />
 
 
 
